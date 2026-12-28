@@ -1,0 +1,6 @@
+font-family = Menlo
+font-size = 14
+theme = Material Darker
+
+# Use xterm-256color over SSH without installing remote terminfo.
+shell-integration-features = ssh-env

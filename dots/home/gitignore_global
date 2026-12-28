@@ -23,25 +23,9 @@ Desktop.ini
 .zcompdump*
 .zsh_history
 
-# Python
-__pycache__/
-*.py[cod]
-*.pyo
-
-# Node / JS
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Logs
-*.log
-
-# Editors
-.vscode/
+# Local editor state
 .idea/
 *.sublime-workspace
-*.sublime-project
 
-# Misc
-.DS_Store
+# Local environment
 .env

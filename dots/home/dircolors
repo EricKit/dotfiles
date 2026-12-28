@@ -16,10 +16,9 @@ TERM linux
 # Basic file attributes
 # ===================================================================
 RESET 0          # reset to "normal" color
-# DIR 01;34      # old directory color
-# LINK 01;36     # old symlink color
-DIR 01;38;5;37   # directory (bold teal, better on dark bg)
-LINK 01;38;5;45  # symlink (bold cyan, better on dark bg)
+# Use the terminal's ANSI palette locally and over SSH.
+DIR 01;34        # blue
+LINK 01;36       # cyan
 MULTIHARDLINK 00
 FIFO 40;33
 SOCK 01;35
@@ -28,12 +27,12 @@ BLK 40;33;01
 CHR 40;33;01
 ORPHAN 40;31;01
 MISSING 00
-SETUID 37;41
+SETUID 30;41
 SETGID 30;43
 CAPABILITY 00
 STICKY_OTHER_WRITABLE 30;42
 OTHER_WRITABLE 01;33
-STICKY 37;44
+STICKY 30;44
 EXEC 01;32       # executables bold green
 
 # ===================================================================
